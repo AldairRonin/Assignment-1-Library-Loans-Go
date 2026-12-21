@@ -40,4 +40,4 @@ The program defers the `CLOSED` message first and the summary second. Deferred c
 - Actual result: `INVALID_DAYS`; `LoanDays` remains `10`.
 
 ## AI assistance acknowledgement
-OpenAI ChatGPT was used to help interpret the assignment brief, draft parts of the Go implementation, and prepare the README. The implementation was checked by running the supplied and additional Go tests and comparing the program output with `expected.txt`. The student should review the code, understand each operation, and be prepared to explain and modify it during the individual defence.
+OpenAI ChatGPT was used to help interpret the assignment brief, draft parts of the Go implementation,explain termins and building code, and prepare the README.
